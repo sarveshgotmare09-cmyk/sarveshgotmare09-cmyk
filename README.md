@@ -49,13 +49,13 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: : I love learning new things, turning challenges into opportunities, and making memories along the way!
 - ---
 
+
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sarveshgotmare09-cmyk&show_icons=true&theme=tokyonight" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sarveshgotmare09-cmyk&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarveshgotmare09-cmyk&layout=compact&theme=tokyonight" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sarveshgotmare09-cmyk&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sarveshgotmare09-cmyk&theme=tokyonight&hide_border=true)
+
 -->
