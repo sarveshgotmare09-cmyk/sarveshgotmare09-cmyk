@@ -31,7 +31,7 @@ I'm Sarvesh, a passionate developer interested in software development, problem-
 - 🚀 My First Personal Website (Coming Soon)
 
 ## 🤝 Connect With Me
-- GitHub: https://github.com/yashaswi2606
+- GitHub: https://github.com/sarveshgotmare09-cmyk
 
 ---
 ⭐ Always learning, always growing!
